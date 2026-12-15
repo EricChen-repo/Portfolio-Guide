@@ -36,6 +36,6 @@ Welcome to my portfolio! Here you'll find a summary of my data, business and des
  
 # Contact
  
-- 💼 [LinkedIn](https://www.linkedin.com/in/your-profile)
-- 📧 your.email@example.com
+- 💼 [LinkedIn](www.linkedin.com/in/ericchen23)
+- 📧 echen9760@gmail.com
  
