@@ -25,17 +25,9 @@ Welcome to my portfolio! Here you'll find a summary of my data, business and des
  
 | Project Link | Completion Date | Focus Area | Project Description | Outcome |
 |---|---|---|---|---|
-| 💼 [Project Name](https://github.com/your-username/repo-name) | Mon YYYY | Market research, strategy, operations | The business problem, your role, and your approach. | Your recommendation or the result it led to. |
- 
-***
- 
-# Design Projects
- 
-| Project Link | Completion Date | Tools | Project Description | View Design |
-|---|---|---|---|---|
-| 🎨 [Project Name](https://github.com/your-username/repo-name) | Mon YYYY | Figma, Canva, Adobe Illustrator | Who it was for, what you designed, and the choices you made. | [Preview](https://www.figma.com/your-design-link) |
- 
-***
+| 🌍 [International Diversification: Innocents Abroad Case Study](https://github.com/EricChen-repo/innocents-abroad) | December 2026 | International finance, portfolio analysis | Tested whether a U.S. investor benefits from investing abroad using a Harvard Business School case dataset of 8 countries' stock markets (1990-2013) plus the S&P 500, MSCI EAFE and MSCI EM. Compared dollar returns and volatility, measured cross-market correlations, split returns into local-market and currency effects, and built minimum-variance and Sharpe-optimal S&P 500/EAFE portfolios across three periods. Group project with [co-author names]. | Found that currency risk erased nearly all of EM's 13.5-point local-currency edge ($+0.49\%$ in dollars), and that adding about 35% EAFE cut volatility by only about 0.6 points ($18.50\% \to 17.87\%$) for 1.2 points of lost return, with no benefit in 2002-2013. |
+| 💸 [Zelle Group Split: A Business Case for Bill Splitting](https://github.com/EricChen-repo/zelle-pm-case) | June 2026 | Product strategy, user research, financial modeling | Proposed a redesigned bill-splitting feature for Zelle after surveying 32 UC Davis students about how they split costs. Built a competitor comparison, a persona, wireframes and mockups, a three-scenario revenue model, a cost estimate, adoption KPIs and a 13-month rollout plan. Group project with [co-author names]. | Base case returns about 290% ROI by the end of year two on a $4.9M build cost (about 33% in the worst case), with a target of 15% more transaction volume. |
+| 🏠 [Airbnb Holiday Campaign: Your Getaway, Your Way](https://github.com/EricChen-repo/airbnb-case-comp) | November 2025 | Marketing strategy, campaign planning, financial analysis | Designed a holiday marketing campaign for Airbnb after reviewing its past holiday ads and defining target audiences. Proposed social media storytelling, free pop-up experiences and out-of-home ads on a $90M budget, with KPIs, a four-phase timeline and a risk plan. Group project with [co-author names]. | Projected a 687% return on marketing investment, lifting Q4 revenue from a $2.83B base case to $3.54B, plus brand lift targets of 6-8% awareness and 10-15% purchase intent. |
  
 # Contact
  
