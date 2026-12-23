@@ -31,10 +31,8 @@ Welcome to my portfolio! Here you'll find a summary of my data, business and des
  
 # Design Projects
 
-| Project Link | Completion Date | Tools | Project Description |
-|---|---|---|---|
-| 🖼️ [Gallery: A Memory Collection Platform](https://github.com/EricChen-repo/gallery-case-study) | November 2026 | Figma, survey research | Designed a memory collection app with a team of 4, informed by a 24-response survey and tested with 5 users. |
-
+| 🖼️ [Gallery: A Memory Collection Platform](https://github.com/EricChen-repo/gallery-case-study) | November 2026 | Figma, survey research | Designed a memory collection app with a team of 4, informed by a 24-response survey and tested with 5 users. [Try the prototype](https://www.figma.com/proto/k1JMDVB9FyJfr52SqjnKCg/Team--1-D.I-Fall-Fellowship?node-id=54-9). |
+| 🤝 [Clubly: Know Before You Go](https://github.com/EricChen-repo/clubly-case-study) | Fall 2026 | User interviews, product design | Practice case study. Interviewed 8 UC Davis students about joining clubs and designed an RSVP and event preview concept to help them decide whether to attend. |
 ***
 
 # Contact
